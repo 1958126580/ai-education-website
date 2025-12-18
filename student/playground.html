@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="代码练习场 - 在线Python编程环境">
+    <title>代码练习场 - AI通识课程</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .code-editor-wrapper {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 600px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            background: var(--bg-primary);
+        }
+        
+        .code-editor-header {
+            padding: var(--spacing-md) var(--spacing-lg);
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .code-editor-body {
+            overflow: hidden;
+        }
+        
+        .code-input {
+            width: 100%;
+            height: 100%;
+            padding: var(--spacing-lg);
+            font-family: var(--font-mono);
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            border: none;
+            resize: none;
+            outline: none;
+        }
+        
+        .code-editor-output {
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-secondary);
+            max-height: 250px;
+            overflow-y: auto;
+        }
+        
+        .code-output-header {
+            padding: var(--spacing-sm) var(--spacing-lg);
+            background: var(--bg-tertiary);
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.875rem;
+        }
+        
+        .code-output {
+            padding: var(--spacing-lg);
+            font-family: var(--font-mono);
+            font-size: 0.875rem;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            color: var(--text-primary);
+        }
+        
+        .code-output-success {
+            color: #10b981;
+        }
+        
+        .code-output-error {
+            color: #ef4444;
+        }
+        
+        .code-output-warning {
+            color: #f59e0b;
+        }
+        
+        .code-output-info {
+            color: var(--text-secondary);
+        }
+        
+        .example-card {
+            cursor: pointer;
+            transition: all var(--transition-base);
+        }
+        
+        .example-card:hover {
+            border-color: var(--primary-color);
+        }
+        
+        .example-card.active {
+            border-color: var(--primary-color);
+            background: var(--bg-secondary);
+        }
+    </style>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <div class="navbar-logo-icon">💻</div>
+                <span>代码练习场</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">学生首页</a></li>
+                <li><a href="courses.html">课程学习</a></li>
+                <li><a href="playground.html" class="active">代码练习</a></li>
+                <li><a href="../index.html">返回主站</a></li>
+            </ul>
+            <div class="flex items-center gap-md">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h1>Python 代码练习场</h1>
+                <p>在线编写和运行Python代码，即学即练</p>
+            </div>
+            
+            <div class="grid" style="grid-template-columns: 1fr 2fr; gap: var(--spacing-xl);">
+                <!-- 左侧：示例代码库 -->
+                <div>
+                    <div class="card">
+                        <h3>📚 示例代码库</h3>
+                        <p class="mb-md" style="font-size: 0.875rem; color: var(--text-secondary);">
+                            点击示例加载代码
+                        </p>
+                        
+                        <div class="flex flex-col gap-sm" id="examplesList">
+                            <!-- 示例列表将由JavaScript动态生成 -->
+                        </div>
+                    </div>
+                    
+                    <div class="card mt-md">
+                        <h4>💡 使用提示</h4>
+                        <ul style="margin-left: 1.5rem; font-size: 0.875rem; color: var(--text-secondary);">
+                            <li>选择示例代码或自己编写</li>
+                            <li>点击"运行"按钮执行代码</li>
+                            <li>查看下方的输出结果</li>
+                            <li>修改代码进行实验</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 右侧：代码编辑器 -->
+                <div>
+                    <div id="codeEditor"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 巴彦淖尔市中小学人工智能通识课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        // 代码示例数据
+        const codeExamples = [
+            {
+                id: 'hello-world',
+                title: '你好，世界！',
+                grade: '四年级',
+                code: `# 第一个Python程序
+print("你好，世界！")
+print("Hello, World!")
+print("欢迎来到AI的世界！")`
+            },
+            {
+                id: 'variables',
+                title: '变量与数据类型',
+                grade: '四年级',
+                code: `# 变量的使用
+name = "小明"
+age = 10
+height = 1.45
+
+print(f"我叫{name}，今年{age}岁，身高{height}米")
+
+# 数据类型
+print(f"name的类型是：{type(name)}")
+print(f"age的类型是：{type(age)}")
+print(f"height的类型是：{type(height)}")`
+            },
+            {
+                id: 'calculation',
+                title: '简单计算',
+                grade: '四年级',
+                code: `# 基本运算
+a = 10
+b = 3
+
+print(f"{a} + {b} = {a + b}")
+print(f"{a} - {b} = {a - b}")
+print(f"{a} × {b} = {a * b}")
+print(f"{a} ÷ {b} = {a / b:.2f}")
+print(f"{a} 的平方 = {a ** 2}")`
+            },
+            {
+                id: 'list-basics',
+                title: '列表基础',
+                grade: '六年级',
+                code: `# 创建列表
+fruits = ["苹果", "香蕉", "橙子", "葡萄"]
+
+print("水果列表：", fruits)
+print("第一个水果：", fruits[0])
+print("最后一个水果：", fruits[-1])
+
+# 添加元素
+fruits.append("草莓")
+print("添加草莓后：", fruits)
+
+# 列表长度
+print(f"一共有 {len(fruits)} 种水果")`
+            },
+            {
+                id: 'loop',
+                title: '循环遍历',
+                grade: '五年级',
+                code: `# for循环
+print("=== 数字1到5 ===")
+for i in range(1, 6):
+    print(f"数字：{i}")
+
+print("\\n=== 遍历列表 ===")
+colors = ["红色", "绿色", "蓝色"]
+for color in colors:
+    print(f"我喜欢{color}")`
+            },
+            {
+                id: 'function',
+                title: '函数定义',
+                grade: '五年级',
+                code: `# 定义函数
+def greet(name):
+    """问候函数"""
+    return f"你好，{name}！"
+
+def add(a, b):
+    """加法函数"""
+    return a + b
+
+# 调用函数
+print(greet("小明"))
+print(greet("小红"))
+
+result = add(10, 20)
+print(f"10 + 20 = {result}")`
+            },
+            {
+                id: 'data-analysis',
+                title: '数据统计',
+                grade: '六年级',
+                code: `# 成绩统计
+scores = [85, 92, 78, 95, 88, 76, 90]
+
+print("成绩列表：", scores)
+print(f"最高分：{max(scores)}")
+print(f"最低分：{min(scores)}")
+print(f"平均分：{sum(scores) / len(scores):.2f}")
+print(f"总人数：{len(scores)}")
+
+# 统计及格人数
+passed = [s for s in scores if s >= 60]
+print(f"及格人数：{len(passed)}")`
+            },
+            {
+                id: 'turtle-graphics',
+                title: '图形绘制',
+                grade: '五年级',
+                code: `# 注意：此示例在浏览器中无法运行turtle
+# 这是turtle库的示例代码，需要在本地Python环境运行
+
+# import turtle
+# 
+# # 创建画布
+# t = turtle.Turtle()
+# t.speed(2)
+# 
+# # 绘制正方形
+# for i in range(4):
+#     t.forward(100)
+#     t.right(90)
+# 
+# turtle.done()
+
+print("⚠️ Turtle图形库需要在本地Python环境中运行")
+print("请在电脑上安装Python后尝试此代码")`
+            }
+        ];
+
+        // 渲染示例列表
+        function renderExamples() {
+            const list = document.getElementById('examplesList');
+            list.innerHTML = codeExamples.map((example, index) => `
+                <div class="example-card card p-md ${index === 0 ? 'active' : ''}" 
+                     onclick="loadExample('${example.id}')"
+                     data-id="${example.id}">
+                    <div class="flex justify-between items-center mb-sm">
+                        <strong style="font-size: 0.9375rem;">${example.title}</strong>
+                        <span class="badge badge-secondary" style="font-size: 0.75rem;">${example.grade}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // 加载示例代码
+        function loadExample(id) {
+            const example = codeExamples.find(ex => ex.id === id);
+            if (!example) return;
+
+            // 更新代码编辑器
+            const codeInput = document.getElementById('codeInput');
+            if (codeInput) {
+                codeInput.value = example.code;
+            }
+
+            // 更新活动状态
+            document.querySelectorAll('.example-card').forEach(card => {
+                card.classList.remove('active');
+                if (card.dataset.id === id) {
+                    card.classList.add('active');
+                }
+            });
+
+            // 更新输出
+            if (window.codeEditor) {
+                window.codeEditor.updateOutput('已加载示例代码，点击"运行"按钮执行', 'info');
+            }
+        }
+
+        // 页面加载完成后初始化
+        document.addEventListener('DOMContentLoaded', () => {
+            // 渲染示例列表
+            renderExamples();
+
+            // 初始化代码编辑器
+            if (window.AIEducation && window.AIEducation.CodeEditor) {
+                window.codeEditor = new window.AIEducation.CodeEditor('codeEditor');
+                window.codeEditor.init();
+
+                // 加载第一个示例
+                setTimeout(() => {
+                    loadExample('hello-world');
+                }, 500);
+            }
+        });
+    </script>
+</body>
+</html>

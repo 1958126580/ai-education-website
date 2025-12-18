@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="学生版 - 巴彦淖尔市中小学人工智能通识课程">
+    <title>学生版 - AI通识课程</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍🎓</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <div class="navbar-logo-icon">👨‍🎓</div>
+                <span>学生版</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="courses.html">课程学习</a></li>
+                <li><a href="playground.html">代码练习</a></li>
+                <li><a href="../index.html">返回主站</a></li>
+            </ul>
+            <div class="flex items-center gap-md">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero" style="min-height: 450px;">
+        <div class="hero-content fade-in">
+            <h1>开启你的AI学习之旅！</h1>
+            <p>探索人工智能的奇妙世界 · 用代码创造未来</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-primary btn-lg">
+                    📚 开始学习
+                </a>
+                <a href="playground.html" class="btn btn-accent btn-lg">
+                    💻 代码练习场
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习路径 -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>你的学习路径</h2>
+                <p>从零基础到AI小达人</p>
+            </div>
+            
+            <div class="grid grid-cols-4">
+                <div class="card">
+                    <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🌱</div>
+                    <h4 class="text-center">启蒙阶段</h4>
+                    <p class="text-center" style="color: var(--text-secondary);">认识AI<br>了解应用</p>
+                    <div class="progress-bar mt-md">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <p class="text-center mt-sm" style="font-size: 0.875rem; color: var(--text-tertiary);">1-2年级</p>
+                </div>
+                
+                <div class="card">
+                    <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🌿</div>
+                    <h4 class="text-center">基础阶段</h4>
+                    <p class="text-center" style="color: var(--text-secondary);">图形编程<br>Python入门</p>
+                    <div class="progress-bar mt-md">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <p class="text-center mt-sm" style="font-size: 0.875rem; color: var(--text-tertiary);">3-4年级</p>
+                </div>
+                
+                <div class="card">
+                    <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🌳</div>
+                    <h4 class="text-center">进阶阶段</h4>
+                    <p class="text-center" style="color: var(--text-secondary);">编程进阶<br>数据处理</p>
+                    <div class="progress-bar mt-md">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <p class="text-center mt-sm" style="font-size: 0.875rem; color: var(--text-tertiary);">5-7年级</p>
+                </div>
+                
+                <div class="card">
+                    <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🚀</div>
+                    <h4 class="text-center">实战阶段</h4>
+                    <p class="text-center" style="color: var(--text-secondary);">机器学习<br>项目实战</p>
+                    <div class="progress-bar mt-md">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <p class="text-center mt-sm" style="font-size: 0.875rem; color: var(--text-tertiary);">8-9年级</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门课程 -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>热门课程</h2>
+                <p>最受欢迎的学习内容</p>
+            </div>
+            
+            <div class="grid grid-cols-3">
+                <div class="card">
+                    <div class="flex justify-between items-center mb-md">
+                        <span class="badge badge-primary">一年级</span>
+                        <span style="font-size: 2rem;">🤖</span>
+                    </div>
+                    <h3>认识AI</h3>
+                    <p>什么是人工智能？AI能做什么？让我们一起探索AI的奇妙世界！</p>
+                    <div class="mt-md">
+                        <a href="courses.html#grade1" class="btn btn-primary btn-sm">开始学习</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="flex justify-between items-center mb-md">
+                        <span class="badge badge-primary">四年级</span>
+                        <span style="font-size: 2rem;">🐍</span>
+                    </div>
+                    <h3>Python入门</h3>
+                    <p>学习编程语言Python，编写你的第一个程序，开启编程之旅！</p>
+                    <div class="mt-md">
+                        <a href="courses.html#grade4" class="btn btn-primary btn-sm">开始学习</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="flex justify-between items-center mb-md">
+                        <span class="badge badge-primary">八年级</span>
+                        <span style="font-size: 2rem;">🧠</span>
+                    </div>
+                    <h3>机器学习</h3>
+                    <p>让计算机自己学习！了解机器学习的原理，创建智能程序。</p>
+                    <div class="mt-md">
+                        <a href="courses.html#grade8" class="btn btn-primary btn-sm">开始学习</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 互动功能 -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>互动学习工具</h2>
+                <p>边学边练，快速掌握</p>
+            </div>
+            
+            <div class="grid grid-cols-2">
+                <div class="card">
+                    <div class="feature-icon">💻</div>
+                    <h3>在线代码编辑器</h3>
+                    <p>无需安装任何软件，直接在浏览器中编写和运行Python代码。实时查看运行结果，即学即练！</p>
+                    <div class="mt-md">
+                        <a href="playground.html" class="btn btn-primary">进入练习场</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>互动小游戏</h3>
+                    <p>通过有趣的游戏学习AI概念。在玩耍中理解算法，在挑战中提升能力！</p>
+                    <div class="mt-md">
+                        <button class="btn btn-secondary" onclick="alert('游戏功能即将上线！')">即将上线</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>挑战项目</h3>
+                    <p>完成真实的AI项目，从简单到复杂，逐步提升。展示你的作品，成为AI小达人！</p>
+                    <div class="mt-md">
+                        <a href="courses.html#projects" class="btn btn-primary">查看项目</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="feature-icon">📊</div>
+                    <h3>学习进度</h3>
+                    <p>查看你的学习进度，了解已掌握的知识点。设定目标，持续进步！</p>
+                    <div class="mt-md">
+                        <button class="btn btn-secondary" onclick="alert('进度跟踪功能即将上线！')">即将上线</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快速开始 -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="card" style="background: var(--gradient-primary); color: white; border: none;">
+                <div class="text-center">
+                    <h2 style="color: white; -webkit-text-fill-color: white;">准备好开始了吗？</h2>
+                    <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; margin-bottom: 2rem;">
+                        选择你的年级，开始精彩的AI学习之旅！
+                    </p>
+                    <div class="flex justify-center gap-lg" style="flex-wrap: wrap;">
+                        <a href="courses.html#grade1" class="btn btn-lg" style="background: white; color: var(--primary-color);">小学低年级</a>
+                        <a href="courses.html#grade4" class="btn btn-lg" style="background: white; color: var(--primary-color);">小学高年级</a>
+                        <a href="courses.html#grade7" class="btn btn-lg" style="background: white; color: var(--primary-color);">初中阶段</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>学习资源</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">课程学习</a></li>
+                        <li><a href="playground.html">代码练习</a></li>
+                        <li><a href="#projects">挑战项目</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>帮助中心</h4>
+                    <ul class="footer-links">
+                        <li><a href="../docs/tutorials/">学习教程</a></li>
+                        <li><a href="../docs/glossary.html">AI术语表</a></li>
+                        <li><a href="../docs/background/">背景知识</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>关于</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#about">关于本课程</a></li>
+                        <li><a href="../index.html#features">课程特色</a></li>
+                        <li><a href="../teacher/index.html">教师版</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>需要帮助？</h4>
+                    <p style="color: var(--text-secondary);">
+                        遇到问题可以问老师<br>
+                        或发邮件给我们<br>
+                        Email: ai-edu@bynr.edu.cn
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 巴彦淖尔市中小学人工智能通识课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

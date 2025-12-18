@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="教学资源 - 巴彦淖尔市中小学人工智能通识课程">
+    <title>教学资源 - AI通识课程</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <div class="navbar-logo-icon">📚</div>
+                <span>教学资源</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">教师首页</a></li>
+                <li><a href="lesson-plans.html">教学计划</a></li>
+                <li><a href="resources.html" class="active">教学资源</a></li>
+                <li><a href="../index.html">返回主站</a></li>
+            </ul>
+            <div class="flex items-center gap-md">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="section" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-lg); background: var(--bg-secondary);">
+        <div class="container text-center">
+            <h1>教学资源库</h1>
+            <p>丰富的教学材料，支持高质量AI教学</p>
+        </div>
+    </section>
+
+    <!-- 资源分类 -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-cols-2">
+                <div class="card" id="assessment">
+                    <div class="feature-icon">📊</div>
+                    <h3>评估工具</h3>
+                    <p class="mb-md">全面评估学生学习效果</p>
+                    
+                    <h5>课堂测验题库</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>选择题、填空题、编程题</li>
+                        <li>按年级和知识点分类</li>
+                        <li>附带参考答案和评分标准</li>
+                    </ul>
+                    
+                    <h5>项目评分标准</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>代码质量评估</li>
+                        <li>创新性评价</li>
+                        <li>完成度检查</li>
+                    </ul>
+                    
+                    <div class="mt-md">
+                        <button class="btn btn-primary btn-sm" onclick="alert('资源下载功能即将上线')">下载资源包</button>
+                    </div>
+                </div>
+                
+                <div class="card" id="guide">
+                    <div class="feature-icon">🎯</div>
+                    <h3>教学指南</h3>
+                    <p class="mb-md">专业的教学方法指导</p>
+                    
+                    <h5>教学方法建议</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>项目式学习（PBL）</li>
+                        <li>翻转课堂</li>
+                        <li>同伴教学</li>
+                        <li>游戏化学习</li>
+                    </ul>
+                    
+                    <h5>课堂管理技巧</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>如何组织小组活动</li>
+                        <li>计算机教室管理</li>
+                        <li>时间分配建议</li>
+                    </ul>
+                    
+                    <div class="mt-md">
+                        <button class="btn btn-primary btn-sm" onclick="alert('查看详细指南')">查看详情</button>
+                    </div>
+                </div>
+                
+                <div class="card" id="cases">
+                    <div class="feature-icon">💡</div>
+                    <h3>教学案例</h3>
+                    <p class="mb-md">优秀教学实践分享</p>
+                    
+                    <h5>课堂教学实录</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>视频录像</li>
+                        <li>教学反思</li>
+                        <li>学生作品展示</li>
+                    </ul>
+                    
+                    <h5>项目式学习案例</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>智能垃圾分类系统</li>
+                        <li>天气预报小助手</li>
+                        <li>简易聊天机器人</li>
+                    </ul>
+                    
+                    <div class="mt-md">
+                        <button class="btn btn-primary btn-sm" onclick="alert('浏览案例库')">浏览案例</button>
+                    </div>
+                </div>
+                
+                <div class="card" id="tech-support">
+                    <div class="feature-icon">🔧</div>
+                    <h3>技术支持</h3>
+                    <p class="mb-md">解决技术问题，顺利开展教学</p>
+                    
+                    <h5>Python环境配置</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>Windows系统安装指南</li>
+                        <li>macOS系统安装指南</li>
+                        <li>常用IDE推荐</li>
+                    </ul>
+                    
+                    <h5>常见问题解答</h5>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>代码运行错误处理</li>
+                        <li>库安装问题</li>
+                        <li>编码问题解决</li>
+                    </ul>
+                    
+                    <div class="mt-md">
+                        <button class="btn btn-primary btn-sm" onclick="alert('查看技术文档')">查看文档</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Python库安装指南 -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="mb-lg">Python常用库安装指南</h2>
+            
+            <div class="card">
+                <h3>📦 教学中常用的Python库</h3>
+                <p class="mb-lg">以下是课程中会用到的Python库及其安装方法</p>
+                
+                <div class="grid grid-cols-2">
+                    <div>
+                        <h5>基础库（通常已内置）</h5>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                            <li><code>math</code> - 数学函数</li>
+                            <li><code>random</code> - 随机数生成</li>
+                            <li><code>datetime</code> - 日期时间处理</li>
+                            <li><code>json</code> - JSON数据处理</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5>需要安装的库</h5>
+                        <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                            <li><code>numpy</code> - 数值计算</li>
+                            <li><code>pandas</code> - 数据分析</li>
+                            <li><code>matplotlib</code> - 数据可视化</li>
+                            <li><code>scikit-learn</code> - 机器学习</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="code-block mt-lg">
+                    <h5 class="mb-md">安装命令（在命令行/终端中运行）：</h5>
+                    <pre><code># 安装单个库
+pip install numpy
+
+# 一次安装多个库
+pip install numpy pandas matplotlib scikit-learn
+
+# 升级库到最新版本
+pip install --upgrade numpy
+
+# 查看已安装的库
+pip list
+
+# 查看库的版本
+pip show numpy</code></pre>
+                </div>
+                
+                <div class="card mt-lg" style="background: #fef3c7; border-color: #f59e0b;">
+                    <h5 style="color: #92400e;">💡 安装提示</h5>
+                    <ul style="margin-left: 1.5rem; color: #78350f;">
+                        <li>确保电脑已连接网络</li>
+                        <li>如果安装速度慢，可以使用国内镜像源</li>
+                        <li>Windows用户可能需要以管理员身份运行命令提示符</li>
+                        <li>建议使用虚拟环境管理项目依赖</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 巴彦淖尔市中小学人工智能通识课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

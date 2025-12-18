@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="课程学习 - 巴彦淖尔市中小学人工智能通识课程">
+    <title>课程学习 - AI通识课程</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .lesson-card {
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .code-preview {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+    </style>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <div class="navbar-logo-icon">📚</div>
+                <span>课程学习</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">学生首页</a></li>
+                <li><a href="courses.html" class="active">课程学习</a></li>
+                <li><a href="playground.html">代码练习</a></li>
+                <li><a href="../index.html">返回主站</a></li>
+            </ul>
+            <div class="flex items-center gap-md">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="section" style="padding-top: var(--spacing-xl); padding-bottom: var(--spacing-lg); background: var(--bg-secondary);">
+        <div class="container text-center">
+            <h1>AI通识课程体系</h1>
+            <p>从一年级到九年级的完整学习路径</p>
+        </div>
+    </section>
+
+    <!-- 一年级课程 -->
+    <section class="section" id="grade1">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">一年级</span>
+                <h2>认识AI - 走进人工智能的世界</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>了解什么是人工智能</li>
+                        <li>认识生活中的AI应用</li>
+                        <li>培养对AI的兴趣和好奇心</li>
+                        <li>建立初步的AI认知</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>AI是什么？机器也能思考吗？</li>
+                        <li>智能机器人：会说话的朋友</li>
+                        <li>语音助手：小爱同学、Siri</li>
+                        <li>AI能做什么？看图识物</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💡 重点课时：AI是什么？</h4>
+                <p class="mb-md">通过生动的例子让学生理解AI的基本概念</p>
+                
+                <div class="grid grid-cols-2">
+                    <div>
+                        <h5>教学要点：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>用简单的语言解释AI</li>
+                            <li>展示AI应用视频</li>
+                            <li>互动游戏：猜猜哪个是AI</li>
+                            <li>画一画：我想象中的机器人</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>课堂活动：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>观看AI机器人视频</li>
+                            <li>体验语音助手对话</li>
+                            <li>讨论：AI能帮我们做什么？</li>
+                            <li>绘画：未来的智能世界</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 二年级课程 -->
+    <section class="section" id="grade2" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">二年级</span>
+                <h2>AI在生活中 - 发现身边的智能</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>认识生活中的AI应用</li>
+                        <li>理解AI如何帮助我们</li>
+                        <li>培养观察和发现能力</li>
+                        <li>建立AI与生活的联系</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>智能家居：让家变聪明</li>
+                        <li>人脸识别：AI认识你</li>
+                        <li>智能推荐：AI懂你喜欢什么</li>
+                        <li>语音翻译：AI帮你说外语</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💡 重点课时：智能家居体验</h4>
+                <p class="mb-md">通过实际案例了解AI在家庭中的应用</p>
+                
+                <div class="grid grid-cols-2">
+                    <div>
+                        <h5>教学要点：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>智能音箱的工作原理</li>
+                            <li>智能灯光控制</li>
+                            <li>扫地机器人的路径规划</li>
+                            <li>智能门锁的安全性</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>课堂活动：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>观看智能家居演示视频</li>
+                            <li>体验语音控制设备</li>
+                            <li>讨论：你家有哪些智能设备？</li>
+                            <li>绘画：我的智能家</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 三年级课程 -->
+    <section class="section" id="grade3">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">三年级</span>
+                <h2>图形化编程 - 用Scratch创造AI作品</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>掌握Scratch编程基础</li>
+                        <li>理解编程的基本概念</li>
+                        <li>学会创建互动作品</li>
+                        <li>培养逻辑思维能力</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>Scratch界面认识</li>
+                        <li>顺序、循环、条件</li>
+                        <li>角色与舞台</li>
+                        <li>智能对话机器人</li>
+                        <li>简单AI游戏制作</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 项目实战：智能问答机器人</h4>
+                <p class="mb-md">使用Scratch创建一个能回答问题的AI机器人</p>
+                
+                <div class="grid grid-cols-2">
+                    <div>
+                        <h5>项目功能：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>机器人能听懂简单问题</li>
+                            <li>根据关键词给出回答</li>
+                            <li>有趣的对话动画</li>
+                            <li>多种问答场景</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5>学习要点：</h5>
+                        <ul style="margin-left: 1.5rem; font-size: 0.9375rem; color: var(--text-secondary);">
+                            <li>使用"询问"积木获取输入</li>
+                            <li>使用"如果...那么"判断</li>
+                            <li>使用"包含"检测关键词</li>
+                            <li>添加声音和动画效果</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-md" style="padding: 1rem; background: var(--bg-secondary); border-radius: var(--radius-md);">
+                    <h5>💡 Scratch编程思路：</h5>
+                    <pre style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">
+当绿旗被点击
+说 "你好！我是AI机器人，问我问题吧！" 2秒
+重复执行
+  询问 "你想问什么？" 并等待
+  如果 回答 包含 "你好" 那么
+    说 "你好！很高兴认识你！" 2秒
+  如果 回答 包含 "天气" 那么
+    说 "今天天气真不错！" 2秒
+  如果 回答 包含 "名字" 那么
+    说 "我叫小智，是一个AI机器人！" 2秒
+  否则
+    说 "这个问题我还在学习中..." 2秒
+                    </pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四年级课程（Python入门） -->
+    <section class="section" id="grade4" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">四年级</span>
+                <h2>Python入门 - 开启编程之旅</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>认识Python编程语言</li>
+                        <li>掌握变量和基本数据类型</li>
+                        <li>学会使用print()输出信息</li>
+                        <li>编写简单的计算程序</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>Python环境认识</li>
+                        <li>第一个程序：Hello World</li>
+                        <li>变量：给数据起名字</li>
+                        <li>数据类型：数字、文字</li>
+                        <li>简单计算：加减乘除</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：变量与数据类型</h4>
+                <p class="mb-md">学习如何使用变量存储和处理数据</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+四年级 - Python入门
+课程2：变量与数据类型
+学习目标：理解变量的概念，掌握基本数据类型的使用
+"""
+
+# ========== 第一部分：认识变量 ==========
+print("=" * 40)
+print("第一部分：认识变量")
+print("=" * 40)
+
+# 变量就像一个盒子，可以存放不同的东西
+name = "小明"  # 字符串类型 - 存放文字
+age = 10       # 整数类型 - 存放整数
+height = 1.45  # 浮点数类型 - 存放小数
+is_student = True  # 布尔类型 - 存放真/假
+
+# 打印变量的值
+print(f"姓名：{name}")
+print(f"年龄：{age}岁")
+print(f"身高：{height}米")
+print(f"是学生吗？{is_student}")
+
+# ========== 第二部分：数据类型 ==========
+print("\n" + "=" * 40)
+print("第二部分：数据类型")
+print("=" * 40)
+
+# 使用type()函数查看数据类型
+print(f"name的类型是：{type(name)}")
+print(f"age的类型是：{type(age)}")
+print(f"height的类型是：{type(height)}")
+print(f"is_student的类型是：{type(is_student)}")
+
+# ========== 第三部分：类型转换 ==========
+print("\n" + "=" * 40)
+print("第三部分：类型转换")
+print("=" * 40)
+
+# 将数字转换为字符串
+age_str = str(age)
+print(f"年龄转换为字符串：'{age_str}'")
+print(f"转换后的类型：{type(age_str)}")
+
+# 将字符串转换为数字
+number_str = "100"
+number_int = int(number_str)
+print(f"字符串'{number_str}'转换为整数：{number_int}")
+print(f"转换后的类型：{type(number_int)}")
+
+# ========== 第四部分：简单计算 ==========
+print("\n" + "=" * 40)
+print("第四部分：简单计算")
+print("=" * 40)
+
+a = 10
+b = 3
+
+print(f"{a} + {b} = {a + b}")  # 加法
+print(f"{a} - {b} = {a - b}")  # 减法
+print(f"{a} × {b} = {a * b}")  # 乘法
+print(f"{a} ÷ {b} = {a / b:.2f}")  # 除法（保留2位小数）
+print(f"{a} 的平方 = {a ** 2}")  # 幂运算
+
+# ========== 第五部分：实践练习 ==========
+print("\n" + "=" * 40)
+print("第五部分：实践练习")
+print("=" * 40)
+
+# 练习1：计算长方形面积
+length = 5
+width = 3
+area = length * width
+print(f"长方形长{length}米，宽{width}米，面积是{area}平方米")
+
+# 练习2：计算平均分
+chinese = 95
+math = 88
+english = 92
+average = (chinese + math + english) / 3
+print(f"语文{chinese}分，数学{math}分，英语{english}分")
+print(f"平均分是：{average:.2f}分")
+
+# ========== 课后思考 ==========
+print("\n" + "=" * 40)
+print("💡 课后思考题")
+print("=" * 40)
+print("1. 尝试创建你自己的变量")
+print("2. 计算你的年龄乘以2是多少")
+print("3. 用变量存储你最喜欢的颜色和数字")
+</code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 五年级课程 -->
+    <section class="section" id="grade5" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">五年级</span>
+                <h2>Python进阶 - 函数与模块</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>理解函数的概念和作用</li>
+                        <li>学会定义和调用函数</li>
+                        <li>掌握模块的导入和使用</li>
+                        <li>使用Turtle绘制图形</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>函数定义与调用</li>
+                        <li>参数和返回值</li>
+                        <li>模块导入(import)</li>
+                        <li>Turtle图形绘制</li>
+                        <li>创意图形项目</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：Turtle绘图</h4>
+                <p class="mb-md">学习使用函数和Turtle模块创作艺术作品</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+五年级 - Python进阶
+课程3：使用Turtle绘制图形
+学习目标：掌握函数定义和Turtle模块的使用
+"""
+
+import turtle
+
+# ========== 第一部分：认识函数 ==========
+print("=" * 50)
+print("第一部分：函数的定义和调用")
+print("=" * 50)
+
+def greet(name):
+    """问候函数 - 向指定的人打招呼"""
+    return f"你好，{name}！欢迎学习Python！"
+
+# 调用函数
+message1 = greet("小明")
+message2 = greet("小红")
+print(message1)
+print(message2)
+
+# ========== 第二部分：绘制基本图形 ==========
+def draw_square(size):
+    """绘制正方形"""
+    for _ in range(4):
+        turtle.forward(size)
+        turtle.right(90)
+
+def draw_star(size):
+    """绘制五角星"""
+    for _ in range(5):
+        turtle.forward(size)
+        turtle.right(144)
+
+def draw_circle_pattern(radius, count):
+    """绘制圆形图案"""
+    angle = 360 / count
+    for _ in range(count):
+        turtle.circle(radius)
+        turtle.right(angle)
+
+# ========== 第三部分：创作彩色图案 ==========
+def draw_colorful_flower():
+    """绘制彩色花朵"""
+    colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple']
+    
+    turtle.speed(0)  # 最快速度
+    turtle.bgcolor('black')  # 黑色背景
+    
+    for i in range(36):
+        turtle.color(colors[i % 6])
+        turtle.circle(100)
+        turtle.left(10)
+
+# ========== 第四部分：实践示例 ==========
+print("\n" + "=" * 50)
+print("第四部分：Turtle绘图演示")
+print("=" * 50)
+print("提示：运行此代码将打开绘图窗口")
+print("你可以修改参数创作自己的作品！")
+
+# 取消下面的注释来运行绘图
+# turtle.setup(800, 600)
+# draw_colorful_flower()
+# turtle.done()
+
+print("\n💡 函数的好处：")
+print("1. 代码可以重复使用")
+print("2. 让程序更有条理")
+print("3. 便于修改和维护")
+print("4. 可以组合创造复杂作品")
+                    </code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 六年级课程（数据处理） -->
+    <section class="section" id="grade6">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">六年级</span>
+                <h2>数据处理 - 用Python分析数据</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>掌握列表和字典的使用</li>
+                        <li>学会文件读写操作</li>
+                        <li>进行简单的数据统计分析</li>
+                        <li>制作基础数据可视化图表</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>列表：存储多个数据</li>
+                        <li>字典：键值对数据结构</li>
+                        <li>文件操作：读取和保存数据</li>
+                        <li>数据统计：最大值、平均值</li>
+                        <li>数据可视化：绘制图表</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：数据统计分析</h4>
+                <p class="mb-md">学习如何处理和分析数据</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+六年级 - 数据处理
+课程3：数据统计分析
+学习目标：使用Python进行数据统计和分析
+"""
+
+# ========== 第一部分：列表基础 ==========
+print("=" * 50)
+print("第一部分：列表 - 存储多个数据")
+print("=" * 50)
+
+# 创建学生成绩列表
+scores = [85, 92, 78, 95, 88, 76, 90, 82, 94, 87]
+
+print(f"成绩列表：{scores}")
+print(f"总人数：{len(scores)}人")
+print(f"第一个成绩：{scores[0]}分")
+print(f"最后一个成绩：{scores[-1]}分")
+
+# ========== 第二部分：数据统计 ==========
+print("\n" + "=" * 50)
+print("第二部分：数据统计分析")
+print("=" * 50)
+
+# 基本统计
+max_score = max(scores)
+min_score = min(scores)
+total_score = sum(scores)
+avg_score = total_score / len(scores)
+
+print(f"最高分：{max_score}分")
+print(f"最低分：{min_score}分")
+print(f"总分：{total_score}分")
+print(f"平均分：{avg_score:.2f}分")
+
+# 统计及格人数
+passed_count = 0
+for score in scores:
+    if score >= 60:
+        passed_count += 1
+
+pass_rate = (passed_count / len(scores)) * 100
+print(f"及格人数：{passed_count}人")
+print(f"及格率：{pass_rate:.1f}%")
+
+# ========== 第三部分：成绩等级划分 ==========
+print("\n" + "=" * 50)
+print("第三部分：成绩等级划分")
+print("=" * 50)
+
+# 定义等级划分函数
+def get_grade(score):
+    """根据分数返回等级"""
+    if score >= 90:
+        return "优秀"
+    elif score >= 80:
+        return "良好"
+    elif score >= 70:
+        return "中等"
+    elif score >= 60:
+        return "及格"
+    else:
+        return "不及格"
+
+# 统计各等级人数
+grade_count = {"优秀": 0, "良好": 0, "中等": 0, "及格": 0, "不及格": 0}
+
+for score in scores:
+    grade = get_grade(score)
+    grade_count[grade] += 1
+
+print("成绩等级分布：")
+for grade, count in grade_count.items():
+    percentage = (count / len(scores)) * 100
+    print(f"  {grade}：{count}人 ({percentage:.1f}%)")
+
+# ========== 第四部分：学生信息管理 ==========
+print("\n" + "=" * 50)
+print("第四部分：学生信息管理（字典）")
+print("=" * 50)
+
+# 使用字典存储学生信息
+students = [
+    {"name": "小明", "score": 85, "class": "一班"},
+    {"name": "小红", "score": 92, "class": "一班"},
+    {"name": "小刚", "score": 78, "class": "二班"},
+    {"name": "小丽", "score": 95, "class": "二班"},
+    {"name": "小华", "score": 88, "class": "一班"}
+]
+
+print("学生成绩表：")
+print(f"{'姓名':<8} {'班级':<8} {'分数':<8} {'等级':<8}")
+print("-" * 40)
+
+for student in students:
+    grade = get_grade(student["score"])
+    print(f"{student['name']:<8} {student['class']:<8} "
+          f"{student['score']:<8} {grade:<8}")
+
+# ========== 第五部分：班级统计 ==========
+print("\n" + "=" * 50)
+print("第五部分：按班级统计")
+print("=" * 50)
+
+# 计算各班平均分
+class_scores = {}
+for student in students:
+    class_name = student["class"]
+    score = student["score"]
+    
+    if class_name not in class_scores:
+        class_scores[class_name] = []
+    class_scores[class_name].append(score)
+
+print("各班级平均分：")
+for class_name, scores_list in class_scores.items():
+    avg = sum(scores_list) / len(scores_list)
+    print(f"  {class_name}：{avg:.2f}分 (共{len(scores_list)}人)")
+
+# ========== 第六部分：数据可视化（文本版） ==========
+print("\n" + "=" * 50)
+print("第六部分：成绩分布图（文本版）")
+print("=" * 50)
+
+# 绘制简单的文本柱状图
+print("分数段分布：")
+ranges = [(90, 100), (80, 89), (70, 79), (60, 69), (0, 59)]
+range_names = ["90-100", "80-89", "70-79", "60-69", "0-59"]
+
+for i, (low, high) in enumerate(ranges):
+    count = sum(1 for s in scores if low <= s <= high)
+    bar = "█" * count
+    print(f"{range_names[i]:>8}: {bar} ({count}人)")
+
+# ========== 课后练习 ==========
+print("\n" + "=" * 50)
+print("💡 课后练习题")
+print("=" * 50)
+print("1. 添加更多学生数据，重新计算统计结果")
+print("2. 找出成绩最高的学生姓名")
+print("3. 计算每个班级的最高分和最低分")
+print("4. 尝试用列表推导式简化代码")
+</code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 七年级课程 -->
+    <section class="section" id="grade7">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">七年级</span>
+                <h2>算法与编程 - 深入Python世界</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>掌握面向对象编程思想</li>
+                        <li>学习常用算法和数据结构</li>
+                        <li>理解类和对象的概念</li>
+                        <li>进行数据可视化</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>面向对象编程(OOP)</li>
+                        <li>类的定义和使用</li>
+                        <li>排序和搜索算法</li>
+                        <li>数据可视化(Matplotlib)</li>
+                        <li>综合项目实践</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：面向对象编程</h4>
+                <p class="mb-md">学习使用类和对象构建程序</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+七年级 - 算法与编程
+课程2：面向对象编程 - 学生管理系统
+学习目标：理解类和对象的概念，掌握面向对象编程
+"""
+
+# ========== 第一部分：定义学生类 ==========
+print("=" * 60)
+print("第一部分：创建学生类")
+print("=" * 60)
+
+class Student:
+    """学生类 - 用于管理学生信息"""
+    
+    # 类变量 - 所有学生共享
+    school_name = "巴彦淖尔市实验中学"
+    student_count = 0
+    
+    def __init__(self, name, age, grade, student_id):
+        """初始化学生对象"""
+        self.name = name  # 实例变量
+        self.age = age
+        self.grade = grade
+        self.student_id = student_id
+        self.scores = {}  # 存储各科成绩
+        Student.student_count += 1
+    
+    def add_score(self, subject, score):
+        """添加成绩"""
+        self.scores[subject] = score
+        print(f"已为{self.name}添加{subject}成绩：{score}分")
+    
+    def get_average(self):
+        """计算平均分"""
+        if not self.scores:
+            return 0
+        return sum(self.scores.values()) / len(self.scores)
+    
+    def display_info(self):
+        """显示学生信息"""
+        print(f"\n学生信息卡")
+        print(f"{'='*40}")
+        print(f"学校：{Student.school_name}")
+        print(f"姓名：{self.name}")
+        print(f"学号：{self.student_id}")
+        print(f"年龄：{self.age}岁")
+        print(f"年级：{self.grade}")
+        print(f"成绩：{self.scores}")
+        print(f"平均分：{self.get_average():.2f}")
+        print(f"{'='*40}")
+
+# ========== 第二部分：创建和使用对象 ==========
+print("\n" + "=" * 60)
+print("第二部分：创建学生对象")
+print("=" * 60)
+
+# 创建学生对象
+student1 = Student("张三", 13, "七年级", "2024001")
+student2 = Student("李四", 13, "七年级", "2024002")
+student3 = Student("王五", 13, "七年级", "2024003")
+
+# 添加成绩
+student1.add_score("语文", 95)
+student1.add_score("数学", 88)
+student1.add_score("英语", 92)
+
+student2.add_score("语文", 87)
+student2.add_score("数学", 95)
+student2.add_score("英语", 90)
+
+# 显示学生信息
+student1.display_info()
+student2.display_info()
+
+print(f"\n当前共有 {Student.student_count} 名学生")
+
+# ========== 第三部分：排序算法 ==========
+print("\n" + "=" * 60)
+print("第三部分：排序算法 - 冒泡排序")
+print("=" * 60)
+
+def bubble_sort(arr):
+    """冒泡排序算法"""
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+
+scores = [85, 92, 78, 95, 88, 76, 90]
+print(f"排序前：{scores}")
+sorted_scores = bubble_sort(scores.copy())
+print(f"排序后：{sorted_scores}")
+
+# ========== 第四部分：搜索算法 ==========
+print("\n" + "=" * 60)
+print("第四部分：搜索算法 - 二分查找")
+print("=" * 60)
+
+def binary_search(arr, target):
+    """二分查找算法（数组必须已排序）"""
+    left, right = 0, len(arr) - 1
+    
+    while left <= right:
+        mid = (left + right) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1
+
+target = 90
+index = binary_search(sorted_scores, target)
+if index != -1:
+    print(f"找到了！分数{target}在位置{index}")
+else:
+    print(f"未找到分数{target}")
+
+# ========== 课后思考 ==========
+print("\n" + "=" * 60)
+print("💡 课后思考与练习")
+print("=" * 60)
+print("1. 为Student类添加更多方法")
+print("2. 尝试实现选择排序算法")
+print("3. 创建一个班级管理类")
+print("4. 思考：面向对象编程的优势是什么？")
+                    </code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 八年级课程（机器学习） -->
+    <section class="section" id="grade8" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">八年级</span>
+                <h2>机器学习入门 - 让计算机自己学习</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>理解机器学习的基本概念</li>
+                        <li>掌握监督学习的原理</li>
+                        <li>学会使用scikit-learn库</li>
+                        <li>实现简单的分类和回归模型</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>机器学习概述</li>
+                        <li>线性回归：预测数值</li>
+                        <li>分类算法：决策树</li>
+                        <li>模型训练与评估</li>
+                        <li>实战项目：成绩预测</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：简单线性回归</h4>
+                <p class="mb-md">学习如何使用机器学习预测数据</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+八年级 - 机器学习入门
+课程2：线性回归 - 预测学习时间与成绩的关系
+学习目标：理解线性回归原理，实现简单的预测模型
+
+注意：此代码需要安装scikit-learn库
+在本地环境运行：pip install scikit-learn numpy matplotlib
+"""
+
+# ========== 第一部分：准备数据 ==========
+print("=" * 60)
+print("第一部分：准备训练数据")
+print("=" * 60)
+
+# 模拟数据：学习时间（小时）与考试成绩（分）的关系
+# 学习时间
+study_hours = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# 对应的考试成绩（大致呈线性关系，成绩 ≈ 50 + 5 * 学习时间）
+scores = [55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
+
+print("训练数据：")
+print(f"{'学习时间(小时)':<15} {'考试成绩(分)':<15}")
+print("-" * 30)
+for hours, score in zip(study_hours, scores):
+    print(f"{hours:<15} {score:<15}")
+
+# ========== 第二部分：简单的线性回归（手工实现） ==========
+print("\n" + "=" * 60)
+print("第二部分：手工实现线性回归")
+print("=" * 60)
+
+# 计算平均值
+avg_hours = sum(study_hours) / len(study_hours)
+avg_score = sum(scores) / len(scores)
+
+print(f"平均学习时间：{avg_hours}小时")
+print(f"平均成绩：{avg_score}分")
+
+# 计算斜率和截距（最小二乘法）
+numerator = 0  # 分子
+denominator = 0  # 分母
+
+for i in range(len(study_hours)):
+    numerator += (study_hours[i] - avg_hours) * (scores[i] - avg_score)
+    denominator += (study_hours[i] - avg_hours) ** 2
+
+slope = numerator / denominator  # 斜率
+intercept = avg_score - slope * avg_hours  # 截距
+
+print(f"\n线性回归方程：成绩 = {slope:.2f} × 学习时间 + {intercept:.2f}")
+
+# ========== 第三部分：使用模型进行预测 ==========
+print("\n" + "=" * 60)
+print("第三部分：预测新数据")
+print("=" * 60)
+
+def predict_score(hours):
+    """根据学习时间预测成绩"""
+    return slope * hours + intercept
+
+# 预测不同学习时间对应的成绩
+test_hours = [2.5, 5.5, 8.5, 11]
+
+print("预测结果：")
+print(f"{'学习时间(小时)':<15} {'预测成绩(分)':<15}")
+print("-" * 30)
+for hours in test_hours:
+    predicted = predict_score(hours)
+    print(f"{hours:<15} {predicted:<15.2f}")
+
+# ========== 第四部分：模型评估 ==========
+print("\n" + "=" * 60)
+print("第四部分：模型评估")
+print("=" * 60)
+
+# 计算预测误差
+total_error = 0
+for i in range(len(study_hours)):
+    predicted = predict_score(study_hours[i])
+    actual = scores[i]
+    error = abs(predicted - actual)
+    total_error += error
+
+avg_error = total_error / len(study_hours)
+print(f"平均预测误差：{avg_error:.2f}分")
+
+# 计算R²分数（决定系数）
+ss_total = sum((score - avg_score) ** 2 for score in scores)
+ss_residual = sum((scores[i] - predict_score(study_hours[i])) ** 2 
+                  for i in range(len(scores)))
+r_squared = 1 - (ss_residual / ss_total)
+
+print(f"R²分数：{r_squared:.4f}")
+print("(R²越接近1，模型拟合效果越好)")
+
+# ========== 第五部分：实际应用示例 ==========
+print("\n" + "=" * 60)
+print("第五部分：实际应用 - 制定学习计划")
+print("=" * 60)
+
+target_score = 85
+required_hours = (target_score - intercept) / slope
+
+print(f"如果你想考{target_score}分，")
+print(f"根据模型预测，你需要学习约{required_hours:.1f}小时")
+
+# ========== 第六部分：使用scikit-learn实现（示例代码） ==========
+print("\n" + "=" * 60)
+print("第六部分：使用scikit-learn库（需要安装）")
+print("=" * 60)
+
+print("""
+# 使用专业的机器学习库
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+# 准备数据（需要转换为2D数组）
+X = np.array(study_hours).reshape(-1, 1)
+y = np.array(scores)
+
+# 创建并训练模型
+model = LinearRegression()
+model.fit(X, y)
+
+# 进行预测
+new_hours = np.array([[2.5], [5.5], [8.5]])
+predictions = model.predict(new_hours)
+
+print("预测结果：", predictions)
+print(f"斜率：{model.coef_[0]:.2f}")
+print(f"截距：{model.intercept_:.2f}")
+print(f"R²分数：{model.score(X, y):.4f}")
+""")
+
+# ========== 课后思考 ==========
+print("\n" + "=" * 60)
+print("💡 课后思考与练习")
+print("=" * 60)
+print("1. 线性回归的局限性是什么？")
+print("2. 如果数据不是线性关系怎么办？")
+print("3. 尝试收集真实数据进行预测")
+print("4. 思考：除了学习时间，还有哪些因素影响成绩？")
+</code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 九年级课程 -->
+    <section class="section" id="grade9">
+        <div class="container">
+            <div class="flex items-center gap-md mb-lg">
+                <span class="badge badge-primary">九年级</span>
+                <h2>深度学习与项目 - AI综合应用</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 mb-xl">
+                <div class="card">
+                    <h3>📖 课程目标</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>理解神经网络基本原理</li>
+                        <li>掌握深度学习基础知识</li>
+                        <li>学会使用深度学习框架</li>
+                        <li>完成综合AI项目</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 学习内容</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>神经网络基础</li>
+                        <li>图像识别与分类</li>
+                        <li>自然语言处理入门</li>
+                        <li>深度学习框架(TensorFlow)</li>
+                        <li>毕业综合项目</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card lesson-card">
+                <h4>💻 核心代码示例：简单神经网络</h4>
+                <p class="mb-md">学习神经网络的基本原理和实现</p>
+                
+                <div class="code-block code-preview">
+                    <pre><code>"""
+九年级 - 深度学习与项目
+课程3：手写数字识别 - 神经网络入门
+学习目标：理解神经网络原理，实现简单的图像识别
+
+注意：完整版需要安装TensorFlow/Keras
+这里展示简化的神经网络概念
+"""
+
+import random
+
+# ========== 第一部分：神经网络基础概念 ==========
+print("=" * 70)
+print("第一部分：理解神经网络")
+print("=" * 70)
+
+class Neuron:
+    """单个神经元"""
+    
+    def __init__(self, num_inputs):
+        """初始化神经元，随机设置权重和偏置"""
+        self.weights = [random.uniform(-1, 1) for _ in range(num_inputs)]
+        self.bias = random.uniform(-1, 1)
+    
+    def activate(self, x):
+        """激活函数 - Sigmoid"""
+        return 1 / (1 + 2.718 ** (-x))
+    
+    def forward(self, inputs):
+        """前向传播：计算输出"""
+        # 加权求和
+        total = sum(w * i for w, i in zip(self.weights, inputs))
+        total += self.bias
+        # 应用激活函数
+        return self.activate(total)
+
+# 创建一个简单的神经元
+neuron = Neuron(num_inputs=3)
+print(f"神经元权重：{[f'{w:.3f}' for w in neuron.weights]}")
+print(f"神经元偏置：{neuron.bias:.3f}")
+
+# 测试神经元
+test_input = [0.5, 0.8, 0.2]
+output = neuron.forward(test_input)
+print(f"\n输入：{test_input}")
+print(f"输出：{output:.3f}")
+
+# ========== 第二部分：简单神经网络 ==========
+print("\n" + "=" * 70)
+print("第二部分：构建简单神经网络")
+print("=" * 70)
+
+class SimpleNeuralNetwork:
+    """简单的三层神经网络"""
+    
+    def __init__(self, input_size, hidden_size, output_size):
+        """初始化网络结构"""
+        # 输入层到隐藏层的神经元
+        self.hidden_layer = [Neuron(input_size) for _ in range(hidden_size)]
+        # 隐藏层到输出层的神经元
+        self.output_layer = [Neuron(hidden_size) for _ in range(output_size)]
+    
+    def predict(self, inputs):
+        """预测：前向传播"""
+        # 隐藏层计算
+        hidden_outputs = [neuron.forward(inputs) for neuron in self.hidden_layer]
+        # 输出层计算
+        final_outputs = [neuron.forward(hidden_outputs) for neuron in self.output_layer]
+        return final_outputs
+
+# 创建神经网络：3个输入，4个隐藏神经元，2个输出
+network = SimpleNeuralNetwork(input_size=3, hidden_size=4, output_size=2)
+
+print("神经网络结构：")
+print(f"  输入层：3个神经元")
+print(f"  隐藏层：4个神经元")
+print(f"  输出层：2个神经元")
+
+# 测试网络
+test_data = [0.5, 0.8, 0.2]
+predictions = network.predict(test_data)
+print(f"\n输入数据：{test_data}")
+print(f"网络输出：{[f'{p:.3f}' for p in predictions]}")
+
+# ========== 第三部分：图像识别概念 ==========
+print("\n" + "=" * 70)
+print("第三部分：图像识别原理")
+print("=" * 70)
+
+def simple_image_to_features(image_matrix):
+    """将简单图像转换为特征向量"""
+    # 假设image_matrix是一个3x3的二值图像
+    features = []
+    for row in image_matrix:
+        for pixel in row:
+            features.append(pixel)
+    return features
+
+# 示例：简单的3x3图像（0=白色，1=黑色）
+# 表示数字"1"
+image_1 = [
+    [0, 1, 0],
+    [0, 1, 0],
+    [0, 1, 0]
+]
+
+# 表示数字"0"
+image_0 = [
+    [1, 1, 1],
+    [1, 0, 1],
+    [1, 1, 1]
+]
+
+print("图像识别示例：")
+print("\n数字'1'的图像：")
+for row in image_1:
+    print("  " + " ".join(["█" if p else "□" for p in row]))
+
+features_1 = simple_image_to_features(image_1)
+print(f"特征向量：{features_1}")
+
+print("\n数字'0'的图像：")
+for row in image_0:
+    print("  " + " ".join(["█" if p else "□" for p in row]))
+
+features_0 = simple_image_to_features(image_0)
+print(f"特征向量：{features_0}")
+
+# ========== 第四部分：使用TensorFlow/Keras（示例代码） ==========
+print("\n" + "=" * 70)
+print("第四部分：使用专业深度学习框架")
+print("=" * 70)
+
+print("""
+# 使用TensorFlow/Keras实现手写数字识别
+# 需要安装：pip install tensorflow
+
+import tensorflow as tf
+from tensorflow import keras
+import numpy as np
+
+# 加载MNIST数据集（手写数字0-9）
+(x_train, y_train), (x_test, y_test) = keras.datasets.mnist.load_data()
+
+# 数据预处理
+x_train = x_train / 255.0  # 归一化到0-1
+x_test = x_test / 255.0
+
+# 构建神经网络模型
+model = keras.Sequential([
+    keras.layers.Flatten(input_shape=(28, 28)),  # 输入层：28x28图像展平
+    keras.layers.Dense(128, activation='relu'),   # 隐藏层：128个神经元
+    keras.layers.Dropout(0.2),                    # Dropout层：防止过拟合
+    keras.layers.Dense(10, activation='softmax')  # 输出层：10个类别
+])
+
+# 编译模型
+model.compile(
+    optimizer='adam',
+    loss='sparse_categorical_crossentropy',
+    metrics=['accuracy']
+)
+
+# 训练模型
+model.fit(x_train, y_train, epochs=5, validation_split=0.2)
+
+# 评估模型
+test_loss, test_acc = model.evaluate(x_test, y_test)
+print(f'测试准确率：{test_acc:.4f}')
+
+# 进行预测
+predictions = model.predict(x_test[:5])
+for i, pred in enumerate(predictions):
+    print(f'图像{i}预测为数字：{np.argmax(pred)}')
+""")
+
+# ========== 第五部分：AI项目思路 ==========
+print("\n" + "=" * 70)
+print("第五部分：毕业项目建议")
+print("=" * 70)
+
+projects = [
+    {
+        "name": "智能垃圾分类系统",
+        "description": "使用图像识别技术自动识别垃圾类型",
+        "skills": ["图像处理", "CNN", "分类算法"]
+    },
+    {
+        "name": "情感分析聊天机器人",
+        "description": "分析用户情绪并给出合适回应",
+        "skills": ["NLP", "情感分析", "对话系统"]
+    },
+    {
+        "name": "学习成绩预测系统",
+        "description": "根据学习数据预测考试成绩",
+        "skills": ["数据分析", "回归模型", "可视化"]
+    },
+    {
+        "name": "智能推荐系统",
+        "description": "为用户推荐感兴趣的内容",
+        "skills": ["协同过滤", "推荐算法", "数据挖掘"]
+    }
+]
+
+print("推荐的毕业项目：\n")
+for i, project in enumerate(projects, 1):
+    print(f"{i}. {project['name']}")
+    print(f"   描述：{project['description']}")
+    print(f"   技能：{', '.join(project['skills'])}\n")
+
+# ========== 课后思考 ==========
+print("=" * 70)
+print("💡 课后思考与展望")
+print("=" * 70)
+print("1. 深度学习与传统机器学习的区别是什么？")
+print("2. 神经网络为什么需要激活函数？")
+print("3. 如何防止神经网络过拟合？")
+print("4. 思考：AI技术如何改变我们的未来？")
+print("\n🎓 恭喜你完成了九年AI通识教育课程！")
+print("继续探索，成为AI时代的创新者！")
+                    </code></pre>
+                </div>
+                
+                <div class="flex gap-md mt-md">
+                    <a href="playground.html" class="btn btn-primary btn-sm">在练习场运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 mt-xl">
+                <div class="card" style="background: var(--gradient-primary); color: white; border: none;">
+                    <h4 style="color: white; -webkit-text-fill-color: white;">🎓 完成学习路径</h4>
+                    <p style="color: rgba(255, 255, 255, 0.9);">
+                        恭喜你完成了从一年级到九年级的完整AI学习旅程！你已经掌握了从AI认知到深度学习的全部知识。
+                    </p>
+                </div>
+                
+                <div class="card" style="background: var(--gradient-accent); color: white; border: none;">
+                    <h4 style="color: white; -webkit-text-fill-color: white;">🚀 继续探索</h4>
+                    <p style="color: rgba(255, 255, 255, 0.9);">
+                        AI领域日新月异，继续学习最新技术，参与开源项目，成为AI时代的创新者和引领者！
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 更多年级导航 -->
+    <section class="section">
+        <div class="container">
+            <div class="card" style="background: var(--gradient-primary); color: white; border: none;">
+                <div class="text-center">
+                    <h3 style="color: white; -webkit-text-fill-color: white;">查看其他年级课程</h3>
+                    <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                        选择你的年级，开始学习
+                    </p>
+                    <div class="grid grid-cols-3" style="gap: var(--spacing-md);">
+                        <a href="#grade1" class="btn btn-lg" style="background: white; color: var(--primary-color);">一年级</a>
+                        <a href="#grade2" class="btn btn-lg" style="background: white; color: var(--primary-color);">二年级</a>
+                        <a href="#grade3" class="btn btn-lg" style="background: white; color: var(--primary-color);">三年级</a>
+                        <a href="#grade4" class="btn btn-lg" style="background: white; color: var(--primary-color);">四年级</a>
+                        <a href="#grade5" class="btn btn-lg" style="background: white; color: var(--primary-color);">五年级</a>
+                        <a href="#grade6" class="btn btn-lg" style="background: white; color: var(--primary-color);">六年级</a>
+                        <a href="#grade7" class="btn btn-lg" style="background: white; color: var(--primary-color);">七年级</a>
+                        <a href="#grade8" class="btn btn-lg" style="background: white; color: var(--primary-color);">八年级</a>
+                        <a href="#grade9" class="btn btn-lg" style="background: white; color: var(--primary-color);">九年级</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 巴彦淖尔市中小学人工智能通识课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        function copyCode(button) {
+            const codeBlock = button.closest('.card').querySelector('code');
+            const code = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(code).then(() => {
+                const originalText = button.textContent;
+                button.textContent = '✓ 已复制';
+                setTimeout(() => {
+                    button.textContent = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

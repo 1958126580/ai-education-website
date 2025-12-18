@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="教师版 - 巴彦淖尔市中小学人工智能通识课程">
+    <title>教师版 - AI通识课程</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍🏫</text></svg>">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <div class="navbar-logo-icon">👨‍🏫</div>
+                <span>教师版</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="lesson-plans.html">教学计划</a></li>
+                <li><a href="resources.html">教学资源</a></li>
+                <li><a href="../index.html">返回主站</a></li>
+            </ul>
+            <div class="flex items-center gap-md">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero" style="min-height: 400px;">
+        <div class="hero-content fade-in">
+            <h1>教师教学平台</h1>
+            <p>完整的教学资源 · 专业的教学工具 · 系统的课程设计</p>
+        </div>
+    </section>
+
+    <!-- 快速导航 -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>教学资源中心</h2>
+                <p>为您提供全方位的教学支持</p>
+            </div>
+            
+            <div class="grid grid-cols-3">
+                <a href="lesson-plans.html" class="card" style="text-decoration: none;">
+                    <div class="feature-icon">📋</div>
+                    <h3>教学计划</h3>
+                    <p>详细的教案设计，包含教学目标、重点难点、教学流程和时间分配</p>
+                    <div class="mt-md">
+                        <span class="badge badge-primary">9个年级</span>
+                        <span class="badge badge-secondary">完整教案</span>
+                    </div>
+                </a>
+                
+                <a href="resources.html" class="card" style="text-decoration: none;">
+                    <div class="feature-icon">📚</div>
+                    <h3>教学资源</h3>
+                    <p>PPT课件、教学视频、参考文献、评估工具等丰富的教学材料</p>
+                    <div class="mt-md">
+                        <span class="badge badge-primary">多媒体</span>
+                        <span class="badge badge-secondary">可下载</span>
+                    </div>
+                </a>
+                
+                <a href="#code-examples" class="card" style="text-decoration: none;">
+                    <div class="feature-icon">💻</div>
+                    <h3>代码示例库</h3>
+                    <p>高质量的Python代码示例，配有详细注释和教学说明</p>
+                    <div class="mt-md">
+                        <span class="badge badge-primary">Python 3</span>
+                        <span class="badge badge-secondary">可运行</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 年级课程快速访问 -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>按年级浏览课程</h2>
+                <p>选择年级查看对应的教学材料</p>
+            </div>
+            
+            <div class="grid grid-cols-3">
+                <div class="card grade-card">
+                    <h4>小学低年级（1-3年级）</h4>
+                    <p class="mb-md">AI启蒙阶段，培养兴趣和基础认知</p>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>一年级：认识AI</li>
+                        <li>二年级：AI在生活中</li>
+                        <li>三年级：图形化编程</li>
+                    </ul>
+                    <a href="lesson-plans.html#primary-low" class="btn btn-secondary btn-sm">查看教案</a>
+                </div>
+                
+                <div class="card grade-card">
+                    <h4>小学高年级（4-6年级）</h4>
+                    <p class="mb-md">Python编程入门，掌握基础技能</p>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>四年级：Python入门</li>
+                        <li>五年级：Python进阶</li>
+                        <li>六年级：数据处理</li>
+                    </ul>
+                    <a href="lesson-plans.html#primary-high" class="btn btn-secondary btn-sm">查看教案</a>
+                </div>
+                
+                <div class="card grade-card">
+                    <h4>初中阶段（7-9年级）</h4>
+                    <p class="mb-md">AI应用与项目实战，深入学习</p>
+                    <ul style="margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary);">
+                        <li>七年级：算法与编程</li>
+                        <li>八年级：机器学习入门</li>
+                        <li>九年级：深度学习与项目</li>
+                    </ul>
+                    <a href="lesson-plans.html#junior" class="btn btn-secondary btn-sm">查看教案</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教学工具 -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>教学工具</h2>
+                <p>辅助您的教学活动</p>
+            </div>
+            
+            <div class="grid grid-cols-2">
+                <div class="card">
+                    <h3>📊 评估工具</h3>
+                    <p class="mb-md">提供多种评估方式，全面了解学生学习情况</p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>课堂测验题库</li>
+                        <li>项目评分标准</li>
+                        <li>学习进度跟踪表</li>
+                        <li>能力评估量表</li>
+                    </ul>
+                    <div class="mt-md">
+                        <a href="resources.html#assessment" class="btn btn-secondary btn-sm">查看详情</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>🎯 教学指南</h3>
+                    <p class="mb-md">帮助您更好地开展AI教学</p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>教学方法建议</li>
+                        <li>常见问题解答</li>
+                        <li>课堂管理技巧</li>
+                        <li>差异化教学策略</li>
+                    </ul>
+                    <div class="mt-md">
+                        <a href="resources.html#guide" class="btn btn-secondary btn-sm">查看详情</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>💡 教学案例</h3>
+                    <p class="mb-md">优秀教学实践分享</p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>课堂教学实录</li>
+                        <li>项目式学习案例</li>
+                        <li>跨学科整合案例</li>
+                        <li>创新教学方法</li>
+                    </ul>
+                    <div class="mt-md">
+                        <a href="resources.html#cases" class="btn btn-secondary btn-sm">查看详情</a>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>🔧 技术支持</h3>
+                    <p class="mb-md">解决技术问题，顺利开展教学</p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary);">
+                        <li>Python环境配置</li>
+                        <li>常用库安装指南</li>
+                        <li>代码调试技巧</li>
+                        <li>在线编程平台使用</li>
+                    </ul>
+                    <div class="mt-md">
+                        <a href="resources.html#tech-support" class="btn btn-secondary btn-sm">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 代码示例预览 -->
+    <section class="section" id="code-examples" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2>代码示例库</h2>
+                <p>高质量的Python教学代码</p>
+            </div>
+            
+            <div class="card">
+                <h3>示例：四年级 - 变量与数据类型</h3>
+                <div class="code-block">
+                    <pre><code># 四年级 - 第2课：变量与数据类型
+# 教学目标：理解变量的概念，掌握基本数据类型
+
+# 1. 变量的定义和使用
+print("=== 变量的使用 ===")
+name = "小明"  # 字符串类型
+age = 10       # 整数类型
+height = 1.45  # 浮点数类型
+
+print(f"我叫{name}，今年{age}岁，身高{height}米")
+
+# 2. 数据类型转换
+print("\n=== 数据类型转换 ===")
+age_str = str(age)  # 转换为字符串
+print(f"年龄的字符串形式：{age_str}")
+
+number_str = "100"
+number_int = int(number_str)  # 转换为整数
+print(f"字符串'100'转换为整数：{number_int}")
+
+# 3. 简单计算
+print("\n=== 简单计算 ===")
+a = 10
+b = 3
+print(f"{a} + {b} = {a + b}")
+print(f"{a} - {b} = {a - b}")
+print(f"{a} × {b} = {a * b}")
+print(f"{a} ÷ {b} = {a / b:.2f}")
+
+# 4. 互动练习
+print("\n=== 互动练习 ===")
+print("请修改上面的代码，创建你自己的变量！")</code></pre>
+                </div>
+                <div class="flex gap-md mt-md">
+                    <a href="../student/playground.html" class="btn btn-primary btn-sm">在线运行</a>
+                    <button class="btn btn-secondary btn-sm" onclick="copyCode(this)">复制代码</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>教师资源</h4>
+                    <ul class="footer-links">
+                        <li><a href="lesson-plans.html">教学计划</a></li>
+                        <li><a href="resources.html">教学资源</a></li>
+                        <li><a href="#code-examples">代码示例</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>学生平台</h4>
+                    <ul class="footer-links">
+                        <li><a href="../student/index.html">学生版首页</a></li>
+                        <li><a href="../student/courses.html">课程学习</a></li>
+                        <li><a href="../student/playground.html">代码练习</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>帮助与支持</h4>
+                    <ul class="footer-links">
+                        <li><a href="../docs/background/">背景知识</a></li>
+                        <li><a href="../docs/tutorials/">教程文档</a></li>
+                        <li><a href="../docs/glossary.html">AI术语表</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <p style="color: var(--text-secondary);">
+                        Email: ai-edu@bynr.edu.cn<br>
+                        教师交流群：123456789
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 巴彦淖尔市中小学人工智能通识课程. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        function copyCode(button) {
+            const codeBlock = button.closest('.card').querySelector('code');
+            const code = codeBlock.textContent;
+            
+            navigator.clipboard.writeText(code).then(() => {
+                const originalText = button.textContent;
+                button.textContent = '✓ 已复制';
+                setTimeout(() => {
+                    button.textContent = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
