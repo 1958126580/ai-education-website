@@ -4,12 +4,12 @@
 
 ## 🤖 国际一流水平的 AI 教育平台
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://github.com/yourusername/ai-education-website)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://github.com/1958126580/ai-education-website)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **为未来培养创新人才 · 从一年级到九年级的完整 AI 学习路径**
 
-[在线访问](https://yourusername.github.io/ai-education-website/) | [教师版](https://yourusername.github.io/ai-education-website/teacher/) | [学生版](https://yourusername.github.io/ai-education-website/student/)
+[在线访问](https://1958126580.github.io/ai-education-website/) | [教师版](https://1958126580.github.io/ai-education-website/teacher/) | [学生版](https://1958126580.github.io/ai-education-website/student/)
 
 </div>
 
@@ -56,7 +56,7 @@
 直接访问 GitHub Pages 部署的网站：
 
 ```
-https://yourusername.github.io/ai-education-website/
+https://1958126580.github.io/ai-education-website/
 ```
 
 ### 本地运行
@@ -64,7 +64,7 @@ https://yourusername.github.io/ai-education-website/
 1. 克隆仓库
 
 ```bash
-git clone https://github.com/yourusername/ai-education-website.git
+git clone https://github.com/1958126580/ai-education-website.git
 cd ai-education-website
 ```
 
@@ -195,7 +195,7 @@ ai-education-website/
 ## 📞 联系方式
 
 - 📧 Email: ai-edu@bynr.edu.cn
-- 🌐 网站: [在线访问](https://yourusername.github.io/ai-education-website/)
+- 🌐 网站: [在线访问](https://1958126580.github.io/ai-education-website/)
 
 ---
 
